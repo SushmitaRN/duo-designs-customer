@@ -1,0 +1,94 @@
+/* Help Page Scoped CSS extracted from help.html */
+
+/* PAGE TABS */
+.page-tabs-wrap { border-bottom: 1.5px solid var(--black); position: sticky; top: 64px; z-index: 99; background: var(--white); }
+.page-tabs { max-width: 1400px; margin: 0 auto; padding: 0 40px; display: flex; overflow-x: auto; scrollbar-width: none; }
+.page-tabs::-webkit-scrollbar { display: none; }
+.page-tab { padding: 16px 28px; font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 13px; text-transform: uppercase; letter-spacing: 1px; background: none; border: none; border-bottom: 3px solid transparent; cursor: pointer; color: var(--gray); white-space: nowrap; transition: all 0.2s; }
+.page-tab:hover { color: var(--black); }
+.page-tab.active { color: var(--black); border-bottom-color: var(--accent); }
+
+/* HERO */
+.page-hero { background: var(--black); color: var(--white); padding: 48px 40px; }
+.page-hero-inner { max-width: 1400px; margin: 0 auto; }
+.page-hero h1 { font-family: 'Bebas Neue', sans-serif; font-size: 80px; letter-spacing: 2px; line-height: 0.9; }
+.page-hero h1 span { color: var(--accent); }
+.page-hero p { font-size: 15px; color: #888; margin-top: 12px; max-width: 500px; }
+
+/* CONTENT */
+.content-wrap { max-width: 1400px; margin: 0 auto; padding: 60px 40px 80px; }
+.panel { display: none; }
+.panel.active { display: block; animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+/* FAQ */
+.faq-cats { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 40px; }
+.faq-cat { padding: 8px 20px; border: 1.5px solid var(--black); background: none; font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: 1px; cursor: pointer; transition: all 0.2s; }
+.faq-cat:hover { background: var(--card-bg); }
+.faq-cat.active { background: var(--black); color: var(--white); }
+.faq-search { display: flex; border: 1.5px solid var(--black); margin-bottom: 40px; }
+.faq-search input { flex: 1; padding: 14px 20px; border: none; font-family: 'Barlow', sans-serif; font-size: 15px; outline: none; background: var(--white); }
+.faq-search button { padding: 14px 24px; background: var(--black); color: var(--white); border: none; font-weight: 800; font-size: 14px; cursor: pointer; transition: background 0.2s; }
+.faq-search button:hover { background: var(--accent); color: var(--black); }
+.faq-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.faq-item { border: 1.5px solid var(--black); border-right: none; border-top: none; }
+.faq-item:nth-child(even) { border-right: 1.5px solid var(--black); }
+.faq-item:nth-child(1), .faq-item:nth-child(2) { border-top: 1.5px solid var(--black); }
+.faq-q { width: 100%; padding: 20px 24px; background: none; border: none; display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; cursor: pointer; font-family: 'Barlow', sans-serif; font-weight: 800; font-size: 14px; text-align: left; text-transform: uppercase; letter-spacing: 0.5px; line-height: 1.4; transition: background 0.2s; }
+.faq-q:hover { background: var(--card-bg); }
+.faq-icon { font-size: 20px; transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1); flex-shrink: 0; margin-top: 1px; }
+.faq-item.open .faq-icon { transform: rotate(45deg); color: var(--accent); background: var(--black); border-radius: 50%; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center; }
+.faq-item.open .faq-q { background: var(--black); color: var(--white); }
+.faq-a { padding: 0; max-height: 0; overflow: hidden; transition: max-height 0.3s ease, padding 0.3s ease; }
+.faq-item.open .faq-a { max-height: 500px; padding: 20px 24px; font-size: 14px; color: #444; line-height: 1.8; border-top: 1.5px solid var(--black); }
+
+/* POLICIES */
+.policy-layout { display: grid; grid-template-columns: 220px 1fr; gap: 48px; align-items: start; }
+.policy-nav { position: sticky; top: 130px; }
+.policy-nav-btn { display: block; width: 100%; text-align: left; padding: 12px 16px; font-family: 'Barlow', sans-serif; font-weight: 700; font-size: 13px; text-transform: uppercase; letter-spacing: 0.5px; background: none; border: none; border-left: 3px solid transparent; color: var(--gray); cursor: pointer; transition: all 0.2s; }
+.policy-nav-btn:hover, .policy-nav-btn.active { color: var(--black); border-left-color: var(--accent); background: var(--card-bg); }
+.policy-content { max-width: 800px; }
+.policy-content h2 { font-family: 'Bebas Neue', sans-serif; font-size: 48px; letter-spacing: 2px; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1.5px solid var(--black); line-height: 1; }
+.policy-content h3 { font-family: 'Barlow Condensed', sans-serif; font-size: 22px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin: 32px 0 12px; }
+.policy-content p { font-size: 15px; color: #333; line-height: 1.8; margin-bottom: 16px; }
+.policy-content ul { margin: 0 0 16px 20px; }
+.policy-content li { font-size: 15px; color: #333; line-height: 1.8; margin-bottom: 6px; }
+.policy-highlight { background: var(--accent); color: var(--black); padding: 16px 20px; margin: 20px 0; border-left: 4px solid var(--black); font-weight: 700; font-size: 14px; }
+
+/* CONTACT */
+.contact-layout { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+.contact-info h2 { font-family: 'Bebas Neue', sans-serif; font-size: 56px; letter-spacing: 2px; margin-bottom: 16px; line-height: 1; }
+.contact-info p { font-size: 15px; color: var(--gray); line-height: 1.7; margin-bottom: 32px; }
+.contact-cards { display: flex; flex-direction: column; gap: 0; }
+.contact-card { display: flex; align-items: center; gap: 20px; padding: 20px; border: 1.5px solid var(--black); border-bottom: none; }
+.contact-card:last-child { border-bottom: 1.5px solid var(--black); }
+.contact-icon { font-size: 28px; width: 52px; height: 52px; background: var(--card-bg); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1.5px solid var(--black); }
+.contact-card-title { font-weight: 800; font-size: 14px; text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 3px; }
+.contact-card-val { font-size: 14px; color: var(--gray); }
+.contact-form h2 { font-family: 'Bebas Neue', sans-serif; font-size: 42px; letter-spacing: 2px; margin-bottom: 28px; line-height: 1; }
+.form-group { margin-bottom: 20px; }
+.form-label { display: block; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 6px; }
+.form-input { width: 100%; padding: 12px 14px; border: 1.5px solid var(--black); background: var(--white); font-family: 'Barlow', sans-serif; font-size: 14px; outline: none; transition: border-color 0.2s; }
+.form-input:focus { border-color: var(--accent); }
+textarea.form-input { min-height: 140px; resize: vertical; }
+.btn-submit { padding: 14px 40px; background: var(--black); color: var(--white); border: 2px solid var(--black); font-family: 'Barlow', sans-serif; font-weight: 900; font-size: 13px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; transition: all 0.2s; }
+.btn-submit:hover { background: var(--accent); color: var(--black); border-color: var(--accent); }
+
+@media (max-width: 1024px) { 
+  .faq-grid { grid-template-columns: 1fr; } 
+  .faq-item:nth-child(even) { border-right: none; } 
+  .faq-item:nth-child(2) { border-top: none; } 
+  .faq-item { border-right: 1.5px solid var(--black); }
+  .policy-layout { grid-template-columns: 1fr; gap: 32px; } 
+  .policy-nav { position: static; display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 1.5px solid var(--black); padding-bottom: 16px; margin-bottom: 8px; } 
+  .policy-nav-btn { width: auto; border: 1.5px solid var(--light-gray); padding: 8px 16px; }
+  .policy-nav-btn.active { border-color: var(--black); background: var(--black); color: var(--white); }
+  .contact-layout { grid-template-columns: 1fr; gap: 48px; } 
+}
+@media (max-width: 768px) { 
+  .content-wrap { padding: 40px 20px; } 
+  .page-hero { padding: 40px 20px; } 
+  .page-hero h1 { font-size: 52px; } 
+  .page-tabs { padding: 0 20px; } 
+  .faq-item { border-right: 1.5px solid var(--black) !important; }
+}

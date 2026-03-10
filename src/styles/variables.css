@@ -1,0 +1,25 @@
+/*
+ * @file         variables.css
+ * @description  Global CSS variables for colors, spacing, and transitions.
+ */
+
+:root {
+  --black: #0a0a0a;
+  --white: #f5f5f0;
+  --accent: #e8ff3b; /* Vibrant Yellow Accent */
+  --gray: #888;
+  --light-gray: #e5e5e0;
+  --error: #e05050;
+  --success: #4a7c59;
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.3s ease;
+  --transition-slow: 0.5s ease;
+
+  --border-radius-sm: 4px;
+  --border-radius-md: 8px;
+  --border-radius-lg: 12px;
+  --border-radius-full: 9999px;
+
+  --nav-height: 64px;
+}
